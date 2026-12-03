@@ -46,34 +46,6 @@ The project uses Python and XGBoost to forecast upcoming cash requirements. I al
 - Forecast data table
 - CSV download option
 
-## How to Run the Project
-
-**Step 1: Clone the repository**
-
-```bash
-git clone https://github.com/your-username/ATM-Cash-Demand-Forecasting-Time-Series.git
-```
-
-**Step 2: Open the project folder**
-
-```bash
-cd ATM-Cash-Demand-Forecasting-Time-Series
-```
-
-**Step 3: Install the required libraries**
-
-```bash
-pip install -r requirements.txt
-```
-
-**Step 4: Run the application**
-
-```bash
-python -m streamlit run app.py
-```
-
-The dashboard will open in your browser.
-
 ## What I Learned
 
 While working on this project, I got practical experience with time series data preparation, feature engineering, lag features, moving averages, regression modelling and building an interactive dashboard.
